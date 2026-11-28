@@ -6,14 +6,14 @@
 
 | Name | Version |
 | ---- | ------- |
-| cloudflare | 5.24.0 |
+| cloudflare | 5.29.0 |
 | sops | 1.4.1 |
 
 ## Providers
 
 | Name | Version |
 | ---- | ------- |
-| cloudflare | 5.24.0 |
+| cloudflare | 5.29.0 |
 | sops | 1.4.1 |
 
 ## Modules
@@ -26,8 +26,8 @@
 
 | Name | Type |
 | ---- | ---- |
-| [cloudflare_dns_record.mx](https://registry.terraform.io/providers/cloudflare/cloudflare/5.24.0/docs/resources/dns_record) | resource |
-| [cloudflare_dns_record.txt](https://registry.terraform.io/providers/cloudflare/cloudflare/5.24.0/docs/resources/dns_record) | resource |
+| [cloudflare_dns_record.mx](https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/dns_record) | resource |
+| [cloudflare_dns_record.txt](https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/dns_record) | resource |
 | [sops_file.secrets](https://registry.terraform.io/providers/carlpett/sops/1.4.1/docs/data-sources/file) | data source |
 
 ## Inputs
