@@ -8,7 +8,7 @@
 | ---- | ------- |
 | terraform | >= 1.3.6 |
 | helm | 3.3.0 |
-| kubernetes | 3.2.1 |
+| kubernetes | 3.6.0 |
 | sops | 1.4.1 |
 
 ## Providers
