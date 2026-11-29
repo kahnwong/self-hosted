@@ -28,6 +28,7 @@ locals {
   ])
   application_proxy = toset([
     "bifrost",
+    "crabfit",
     "dashboard",
     "freellmapi",
     "ha",

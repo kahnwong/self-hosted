@@ -10,6 +10,7 @@ import (
 func main() {
 	fd := map[string]map[string]string{
 		"services": {
+			"api.crabfit":   "30095",
 			"api.qrcode":    "30077",
 			"api.weather":   "30078",
 			"authentik":     "30047",
@@ -21,7 +22,6 @@ func main() {
 			"jellyfin":      "jellyfin.services",
 			"llm-context":   "30055",
 			"miniflux":      "30007",
-			"qa-api":        "30043",
 			"readeck":       "30089",
 			"retrooo":       "30081",
 			"rustpad":       "rustpad.services",

@@ -1,0 +1,24 @@
+kind: Deployment
+name: crabfit-api
+replicaCount: 1
+containers:
+  - name: crabfit-api
+    repository: ghcr.io/kahnwong/crabfit-backend
+    tag: "aead4e0"
+    port: 3000
+    volumeMounts:
+      # sudo chown -R 65532:65532 data
+      - name: data
+        mountPath: /data
+    env:
+      - name: DATABASE_URL
+        value: "sqlite:///data/crabfit.db?mode=rwc"
+      - name: FRONTEND_URL
+        value: "https://crabfit.karnwong.me"
+volumes:
+  - name: data
+    hostPath:
+      path: /opt/crabfit/data
+service:
+  port: 3000
+  nodePort: 30095

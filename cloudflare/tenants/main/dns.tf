@@ -39,11 +39,13 @@ locals {
     "wakapi",
   ])
   selfhosted_non_proxied = setunion(toset([
+    "api.crabfit",
     "api.qrcode",
     "api.todotxt",
     "api.weather",
     "authentik",
     "cpubench",
+    "crabfit",
     "garage",
     "git",
     "go",

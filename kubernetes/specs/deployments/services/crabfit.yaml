@@ -1,0 +1,15 @@
+name: crabfit
+containers:
+  - name: crabfit
+    repository: ghcr.io/kahnwong/crabfit-frontend
+    tag: "aead4e0"
+    port: 3080
+    env:
+      - name: INTERNAL_API_URL
+        value: "http://crabfit-api.services.svc.cluster.local:3000"
+      - name: NODE_ENV
+        value: production
+      - name: NEXT_TELEMETRY_DISABLED
+        value: "1"
+      - name: NODE_OPTIONS
+        value: "--dns-result-order=ipv4first"

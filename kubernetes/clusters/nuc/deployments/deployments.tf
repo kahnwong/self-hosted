@@ -17,6 +17,7 @@ locals {
     services = [
       "cloud",
       "cpubench",
+      "crabfit-api",
       "dashboard",
       "fava",
       "freellmapi",
@@ -52,6 +53,7 @@ locals {
     playground = [
     ]
     services = [
+      "crabfit",
       "jellyfin",
       "opengist",
       "rustpad",

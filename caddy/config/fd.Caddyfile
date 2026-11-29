@@ -1,3 +1,6 @@
+api.crabfit.karnwong.me {
+    import base 30095
+}
 api.qrcode.karnwong.me {
     import base 30077
 }
@@ -30,9 +33,6 @@ llm-context.karnwong.me {
 }
 miniflux.karnwong.me {
     import base 30007
-}
-qa-api.karnwong.me {
-    import base 30043
 }
 readeck.karnwong.me {
     import base 30089
