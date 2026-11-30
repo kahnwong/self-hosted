@@ -63,7 +63,7 @@ kubectl patch configmap/config-network \
 kubectl patch configmap/config-domain \
       --namespace knative-serving \
       --type merge \
-      --patch '{"data":{"example.com":""}}'
+      --patch '{"data":{"karnwong.me":""}}'
 
 # validate
 kubectl describe configmap/config-domain --namespace knative-serving
