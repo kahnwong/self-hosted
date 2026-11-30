@@ -4,14 +4,14 @@
 - <https://knative.dev/blog/articles/set-up-a-local-knative-environment-with-kind/>
 
 ```bash
-kubectl apply -f https://github.com/knative/serving/releases/download/knative-v1.23.0/serving-crds.yaml
-kubectl apply -f https://github.com/knative/serving/releases/download/knative-v1.23.0/serving-core.yaml
+kubectl apply -f https://github.com/knative/serving/releases/download/knative-v1.24.0/serving-crds.yaml
+kubectl apply -f https://github.com/knative/serving/releases/download/knative-v1.24.0/serving-core.yaml
 ```
 
 Modify kourier to use nodePort
 
 ```bash
-wget https://github.com/knative/net-kourier/releases/download/knative-v1.23.0/kourier.yaml
+wget https://github.com/knative/net-kourier/releases/download/knative-v1.24.1/kourier.yaml
 ```
 
 ```yaml
@@ -30,6 +30,22 @@ spec:
   selector:
     app: 3scale-kourier-gateway
   type: NodePort # change to this
+```
+
+Or use yq:
+
+```bash
+yq -i '
+     (. | select(
+       .kind == "Service" and
+       .metadata.name == "kourier" and
+       .metadata.namespace == "kourier-system"
+     )) |= (
+       .spec.type = "NodePort" |
+       (.spec.ports[] | select(.name == "http2")).nodePort = 31080 |
+       (.spec.ports[] | select(.name == "https")).nodePort = 31443
+     )
+   ' kourier.yaml
 ```
 
 ```bash
