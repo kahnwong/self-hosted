@@ -124,5 +124,5 @@ resource "github_actions_secret" "tangled_mirrors" {
 
   repository  = each.key
   secret_name = "TANGLED_SSH_KEY"
-  value       = filebase64("~/.ssh/tangled-github-ci")
+  value       = filebase64("~/.ssh/forge.terraform.tangled-github-ci")
 }
