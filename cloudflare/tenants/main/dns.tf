@@ -1,5 +1,6 @@
 locals {
   github_pages = toset([
+    "vert",
   ])
   vercel = toset([
     "transform",
