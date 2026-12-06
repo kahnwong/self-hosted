@@ -40,9 +40,6 @@ All users - API Tokens:Edit
 | [cloudflare_api_token.deploy_cloudflare_pages](https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/api_token) | resource |
 | [cloudflare_api_token.r2_backup](https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/api_token) | resource |
 | [cloudflare_api_token.r2_restic_rw](https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/api_token) | resource |
-| [cloudflare_api_token.r2_ro](https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/api_token) | resource |
-| [cloudflare_api_token.r2_send_rw](https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/api_token) | resource |
-| [cloudflare_api_token.r2_terraform_state_rw](https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/api_token) | resource |
 | [cloudflare_dns_record.bird_dns](https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/dns_record) | resource |
 | [cloudflare_dns_record.bird_private_dns](https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/dns_record) | resource |
 | [cloudflare_dns_record.bluesky_txt](https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/dns_record) | resource |
@@ -78,6 +75,7 @@ All users - API Tokens:Edit
 | ---- | ----------- |
 | cloudflare\_api\_token\_ddns\_updater | n/a |
 | cloudflare\_api\_token\_deploy\_cloudflare\_pages | n/a |
+| cloudflare\_api\_token\_r2\_restic\_rw | output "cloudflare\_api\_token\_r2\_backup" { sensitive = true  value = tomap({ "access\_key\_id" : cloudflare\_api\_token.r2\_backup.id, "secret\_access\_key" : sha256(cloudflare\_api\_token.r2\_backup.value), } ) }  output "cloudflare\_api\_token\_r2\_ro" { sensitive = true  value = tomap({ "access\_key\_id" : cloudflare\_api\_token.r2\_ro.id, "secret\_access\_key" : sha256(cloudflare\_api\_token.r2\_ro.value), } ) }  output "cloudflare\_api\_token\_r2\_send\_rw" { sensitive = true  value = tomap({ "access\_key\_id" : cloudflare\_api\_token.r2\_send\_rw.id, "secret\_access\_key" : sha256(cloudflare\_api\_token.r2\_send\_rw.value), } ) }  output "cloudflare\_api\_token\_caddy\_wildcard\_tls" { sensitive = true value     = cloudflare\_api\_token.caddy\_wildcard\_tls.value } |
 <!-- END_TF_DOCS -->e\_zone\_id | n/a | `string` | n/a | yes |
 
 | private\_dns | n/a | `set(string)` | n/a | yes |

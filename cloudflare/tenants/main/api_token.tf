@@ -74,56 +74,18 @@ resource "cloudflare_api_token" "r2_backup" {
       effect = "allow"
       permission_groups = [
         {
-          # data.cloudflare_api_token_permission_groups.all.account["Workers R2 Storage Write"],
-          id = "bf7481a1826f439697cb59a20b22293e"
+          id = "2efd5506f9c8494dacb1fa10a3e7d5b6",
         }
       ]
       resources = jsonencode({
-        "com.cloudflare.api.account.${var.cloudflare_account_id}" = "*"
+        "com.cloudflare.edge.r2.bucket.${var.cloudflare_account_id}_default_backup"         = "*"
+        "com.cloudflare.edge.r2.bucket.${var.cloudflare_account_id}_default_backup-monthly" = "*"
       })
     }
   ]
 }
 
-resource "cloudflare_api_token" "r2_ro" {
-  name   = "r2-ro"
-  status = "active"
 
-  policies = [
-    {
-      effect = "allow"
-      permission_groups = [
-        {
-          # data.cloudflare_api_token_permission_groups.all.account["Workers R2 Storage Read"]
-          id = "b4992e1108244f5d8bfbd5744320c2e1"
-        }
-      ]
-      resources = jsonencode({
-        "com.cloudflare.api.account.${var.cloudflare_account_id}" = "*"
-      })
-    }
-  ]
-}
-
-resource "cloudflare_api_token" "r2_send_rw" {
-  name   = "r2-send-rw"
-  status = "active"
-
-  policies = [
-    {
-      effect = "allow"
-      permission_groups = [
-        {
-          # data.cloudflare_api_token_permission_groups.all.r2["Workers R2 Storage Bucket Item Write"],
-          id = "2efd5506f9c8494dacb1fa10a3e7d5b6"
-        }
-      ]
-      resources = jsonencode({
-        "com.cloudflare.edge.r2.bucket.${var.cloudflare_account_id}_default_send" = "*"
-      })
-    }
-  ]
-}
 
 resource "cloudflare_api_token" "r2_restic_rw" {
   name   = "r2-restic-rw"
@@ -140,26 +102,6 @@ resource "cloudflare_api_token" "r2_restic_rw" {
       ]
       resources = jsonencode({
         "com.cloudflare.edge.r2.bucket.${var.cloudflare_account_id}_default_restic" = "*"
-      })
-    }
-  ]
-}
-
-resource "cloudflare_api_token" "r2_terraform_state_rw" {
-  name   = "r2-terraform-state-rw"
-  status = "active"
-
-  policies = [
-    {
-      effect = "allow"
-      permission_groups = [
-        {
-          # data.cloudflare_api_token_permission_groups.all.r2["Workers R2 Storage Bucket Item Write"],
-          id = "2efd5506f9c8494dacb1fa10a3e7d5b6"
-        }
-      ]
-      resources = jsonencode({
-        "com.cloudflare.edge.r2.bucket.${var.cloudflare_account_id}_default_terraform-state" = "*"
       })
     }
   ]

@@ -4,8 +4,6 @@ locals {
     "backup-monthly",
     "public",
     "restic",
-    "send",
-    "terraform-state",
   ])
 }
 
