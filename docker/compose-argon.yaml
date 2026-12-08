@@ -37,7 +37,7 @@ services:
     networks:
       - warpgate
   adguardhome: # for blocklist: <https://github.com/hagezi/dns-blocklists>
-    image: adguard/adguardhome:v1.0.0
+    image: adguard/adguardhome:v1.0.2
     container_name: adguardhome
     restart: always
     volumes:
