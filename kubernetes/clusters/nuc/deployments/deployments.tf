@@ -137,7 +137,7 @@ resource "helm_release" "authentik" {
   name       = "authentik"
   namespace  = "infrastructure"
   repository = "https://charts.goauthentik.io"
-  version    = "2026.8.7"
+  version    = "2026.11.0"
   chart      = "authentik"
 
   values = [
