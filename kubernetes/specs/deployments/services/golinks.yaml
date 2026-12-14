@@ -5,7 +5,7 @@ kubeGreen: true
 containers:
   - name: golinks
     repository: ghcr.io/kahnwong/golinks
-    tag: "1b6790c"
+    tag: "398728a"
     port: 3000
     env:
       - name: MODE

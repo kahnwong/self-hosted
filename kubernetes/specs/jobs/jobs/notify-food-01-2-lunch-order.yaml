@@ -4,7 +4,7 @@ schedule: 0 4 * * *
 containers:
   - name: food-01-2-lunch-order
     repository: ghcr.io/kahnwong/notify
-    tag: f4bd3e6
+    tag: 72c66d3
     envFrom:
       - secretRef:
           name: notify

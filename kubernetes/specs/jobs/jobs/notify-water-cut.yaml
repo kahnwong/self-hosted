@@ -3,7 +3,7 @@ schedule: "0 */6 * * *"
 containers:
   - name: notify-water-cut
     repository: ghcr.io/kahnwong/notify
-    tag: f4bd3e6
+    tag: 72c66d3
     envFrom:
       - secretRef:
           name: notify

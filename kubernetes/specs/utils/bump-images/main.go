@@ -13,6 +13,7 @@ import (
 )
 
 var repos = map[string]string{
+	// `notify` needs to be updated manually
 	"kahnwong/cpubench":           "../../deployments/services/cpubench.yaml",
 	"kahnwong/dashboard":          "../../deployments/services/dashboard.yaml",
 	"kahnwong/docker-fava":        "../../deployments/services/fava.yaml",
