@@ -52,6 +52,13 @@ var configs = []Config{
 		CPU:      "1",
 		Image:    osImages.debian,
 	},
+	{
+		Name:     "hound",
+		NodePort: 30203,
+		Memory:   "1Gi",
+		CPU:      "1",
+		Image:    osImages.debian,
+	},
 }
 
 type Config struct {
