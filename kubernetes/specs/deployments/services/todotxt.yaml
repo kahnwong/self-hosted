@@ -5,7 +5,7 @@ kubeGreen: true
 containers:
   - name: todotxt
     repository: ghcr.io/kahnwong/todotxt
-    tag: "d619bd3"
+    tag: "ae4b3fc"
     port: 3000
     env:
       - name: LISTEN_ADDR
