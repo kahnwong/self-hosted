@@ -6,7 +6,7 @@ kubeGreen: true
 containers:
   - name: sandbox
     repository: ghcr.io/kahnwong/sandbox
-    tag: "7a6f158"
+    tag: "47389bf"
     port: 3000
     env:
       - name: LOG_LEVEL
