@@ -37,6 +37,7 @@ locals {
       "opengist",
       "qrcode-api",
       "readeck",
+      "redlib",
       "retrooo",
       "supersecretmessage-vault",
       "wakapi",

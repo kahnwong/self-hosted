@@ -15,7 +15,7 @@ repos:
       - id: fix-byte-order-marker
       - id: mixed-line-ending
   - repo: https://github.com/kahnwong/pre-commit
-    rev: "b0accfb"
+    rev: "42b2138"
     hooks:
       - id: go-build
       - id: go-fmt

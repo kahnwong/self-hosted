@@ -9,6 +9,9 @@ containers:
     tag: "latest"
     port: 8080
     livenessProbeScheme: tcp
+    envFrom:
+      - secretRef:
+          name: redlib
 service:
   port: 8080
   nodePort: 30097
