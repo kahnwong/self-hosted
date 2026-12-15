@@ -1,0 +1,21 @@
+kind: Deployment
+name: koito
+replicaCount: 1
+containers:
+  - name: koito
+    repository: gabehf/koito
+    tag: "v0.3"
+    port: 4110
+    env:
+      - name: KOITO_LOG_LEVEL
+        value: error
+    volumeMounts:
+      - name: data
+        mountPath: /etc/koito
+volumes:
+  - name: data
+    hostPath:
+      path: /opt/koito/data
+service:
+  port: 4110
+  nodePort: 30099

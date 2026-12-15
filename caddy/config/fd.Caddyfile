@@ -31,6 +31,9 @@ immich.karnwong.me {
 jellyfin.karnwong.me {
     import knative jellyfin.services
 }
+koito.karnwong.me {
+    import base 30099
+}
 llm-context.karnwong.me {
     import base 30055
 }

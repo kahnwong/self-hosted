@@ -21,6 +21,7 @@ func main() {
 			"harbor":        "30500",
 			"immich":        "30030",
 			"jellyfin":      "jellyfin.services",
+			"koito":         "30099",
 			"llm-context":   "30055",
 			"miniflux":      "30007",
 			"readeck":       "30089",

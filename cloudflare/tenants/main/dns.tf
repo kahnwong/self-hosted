@@ -16,6 +16,7 @@ locals {
     "fusion",
     "gist",
     "invidious",
+    "koito",
     "ladder",
     "linkding",
     "livegrep",

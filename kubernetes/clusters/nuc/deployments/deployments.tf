@@ -27,6 +27,7 @@ locals {
       "immich",
       "immich-machine-learning",
       "immich-valkey",
+      "koito",
       "koreader-sync-server",
       "ladder",
       "linkding",
