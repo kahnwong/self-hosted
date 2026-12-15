@@ -6,7 +6,6 @@ locals {
       "ntfy",
     ]
     services = [
-      # "filebrowser",
     ]
   })
 }
