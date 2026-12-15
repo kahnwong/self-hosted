@@ -1,7 +1,6 @@
 kind: Deployment
 name: golinks
 replicaCount: 1
-kubeGreen: true
 containers:
   - name: golinks
     repository: ghcr.io/kahnwong/golinks
