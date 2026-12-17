@@ -9,6 +9,8 @@ containers:
     env:
       - name: KOITO_LOG_LEVEL
         value: error
+      - name: KOITO_DEFAULT_THEME
+        value: black
     volumeMounts:
       - name: data
         mountPath: /etc/koito
