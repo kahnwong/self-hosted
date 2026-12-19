@@ -38,6 +38,7 @@ locals {
     "music", # navidrome
     "pdf",
     "redlib",
+    "sloptotal",
     "wabbajack",
   ])
 }
