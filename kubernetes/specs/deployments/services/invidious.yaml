@@ -11,6 +11,9 @@ containers:
     env:
       - name: INVIDIOUS_PORT
         value: "3000"
+    securityContext:
+      appArmorProfile:
+        type: Unconfined
     volumeMounts:
       - name: config
         mountPath: /invidious/config/config.yml
