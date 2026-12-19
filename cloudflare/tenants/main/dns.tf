@@ -30,6 +30,7 @@ locals {
     "retrooo",
     "rustpad",
     "secrets",
+    "sloptotal",
     "sshx",
     "thai-tech-cal",
     "todotxt",

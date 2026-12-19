@@ -39,13 +39,14 @@ locals {
       "notes",
       "qrcode-api",
       "readeck",
+      "redlib",
       "retrooo",
+      "sloptotal",
       "sshx",
       "supersecretmessage", "supersecretmessage-vault",
       "todotxt",
       "wabbajack",
       "wakapi",
-      "redlib",
       "weather-api",
     ]
   })

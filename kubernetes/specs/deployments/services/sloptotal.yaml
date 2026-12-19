@@ -1,0 +1,25 @@
+kind: Deployment
+name: sloptotal
+replicaCount: 1
+kubeGreen: true
+containers:
+  - name: sloptotal
+    repository: ghcr.io/pablocaeg/sloptotal
+    tag: latest
+    port: 8000
+    volumeMounts:
+      - name: models
+        mountPath: /app/models
+      - name: data
+        mountPath: /app/data
+volumes:
+  # sudo chown -R 999:999 models data
+  - name: models
+    hostPath:
+      path: /opt/sloptotal/models
+  - name: data
+    hostPath:
+      path: /opt/sloptotal/data
+service:
+  port: 8000
+  nodePort: 30102
