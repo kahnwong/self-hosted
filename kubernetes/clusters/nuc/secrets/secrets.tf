@@ -32,6 +32,7 @@ locals {
       "fusion",
       "golinks",
       "immich", "immich-machine-learning",
+      "invidious-companion",
       "miniflux",
       "notes-sync",
       "opengist",
@@ -55,6 +56,7 @@ locals {
     playground = ["postgres-playground"]
     services = [
       "immich-postgres",
+      "invidious-postgres",
       "miniflux-postgres",
       "wakapi-postgres",
     ]

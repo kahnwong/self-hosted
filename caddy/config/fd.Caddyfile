@@ -77,7 +77,7 @@ ha.karnwong.me {
     import authentik_base 8123
 }
 invidious.karnwong.me {
-    import authentik_base 3000
+    import authentik_base 30101
 }
 ladder.karnwong.me {
     import authentik_base 30085

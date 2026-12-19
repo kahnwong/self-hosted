@@ -1,0 +1,24 @@
+kind: Deployment
+name: invidious
+replicaCount: 1
+containers:
+  - name: invidious
+    repository: quay.io/invidious/invidious
+    tag: 2026.12.14-1ee5530
+    port: 3000
+    livenessProbeScheme: tcp
+    env:
+      - name: INVIDIOUS_PORT
+        value: "3000"
+    volumeMounts:
+      - name: config
+        mountPath: /invidious/config/config.yml
+        subPath: config.yml
+        readOnly: true
+volumes:
+  - name: config
+    configMap:
+      name: invidious.config.sops.yml
+service:
+  port: 3000
+  nodePort: 30101

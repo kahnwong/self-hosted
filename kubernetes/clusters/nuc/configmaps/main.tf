@@ -13,6 +13,10 @@ locals {
         filename : "Caddyfile",
         input_type : "raw"
       },
+      {
+        source : "invidious.config.sops.yml",
+        filename : "config.yml",
+      },
     ]
     jobs = [
       {

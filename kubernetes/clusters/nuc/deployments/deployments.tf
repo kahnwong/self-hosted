@@ -27,6 +27,8 @@ locals {
       "immich",
       "immich-machine-learning",
       "immich-valkey",
+      "invidious",
+      "invidious-companion",
       "koito",
       "koreader-sync-server",
       "ladder",
@@ -72,6 +74,7 @@ locals {
     playground = ["postgres-playground"]
     services = [
       "immich-postgres",
+      "invidious-postgres",
       "miniflux-postgres",
       "wakapi-postgres",
     ]

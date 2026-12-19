@@ -42,7 +42,7 @@ func main() {
 			"dashboard": "30053",
 			"fava":      "30065",
 			"ha":        "8123",
-			"invidious": "3000",
+			"invidious": "30101",
 			"ladder":    "30085",
 			"linkding":  "30005",
 			"livegrep":  "30033",

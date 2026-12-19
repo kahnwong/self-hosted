@@ -1,0 +1,26 @@
+kind: Deployment
+name: invidious-companion
+replicaCount: 1
+containers:
+  - name: invidious-companion
+    repository: quay.io/invidious/invidious-companion
+    tag: 2026.11.27-2476628
+    port: 8282
+    livenessProbeScheme: tcp
+    envFrom:
+      - secretRef:
+          name: invidious-companion
+    securityContext:
+      allowPrivilegeEscalation: false
+      readOnlyRootFilesystem: true
+      capabilities:
+        drop: [ALL]
+    volumeMounts:
+      - name: cache
+        mountPath: /var/tmp/youtubei.js
+volumes:
+  - name: cache
+    hostPath:
+      path: /opt/invidious/cache
+service:
+  port: 8282
