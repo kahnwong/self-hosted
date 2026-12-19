@@ -6,7 +6,8 @@ metadata:
     chart: "{{ .Chart.Name }}-{{ .Chart.Version | replace "+" "_" }}"
   annotations: # <https://github.com/cloudnative-pg/cloudnative-pg/issues/11343>
     container.apparmor.security.beta.kubernetes.io/postgres: unconfined
-    container.apparmor.security.beta.kubernetes.io/initdb: unconfined
+    container.apparmor.security.beta.kubernetes.io/initdb: unconfined # for backward compat
+    container.apparmor.security.beta.kubernetes.io/bootstrap-instance: unconfined
 spec:
   imageName: {{ .Values.cnpg.image | quote }}
   instances: {{ .Values.cnpg.instances | default 1 }}
