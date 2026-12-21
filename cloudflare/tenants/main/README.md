@@ -51,6 +51,7 @@ All users - API Tokens:Edit
 | [cloudflare_dns_record.pop_mx_send](https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/dns_record) | resource |
 | [cloudflare_dns_record.pop_txt_key](https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/dns_record) | resource |
 | [cloudflare_dns_record.pop_txt_send](https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/dns_record) | resource |
+| [cloudflare_dns_record.resend_mail](https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/dns_record) | resource |
 | [cloudflare_dns_record.selfhosted_dns](https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/dns_record) | resource |
 | [cloudflare_dns_record.selfhosted_internal_dns](https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/dns_record) | resource |
 | [cloudflare_dns_record.vercel_dns](https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/dns_record) | resource |

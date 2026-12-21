@@ -25,3 +25,12 @@ resource "cloudflare_dns_record" "pop_txt_key" {
   content = data.sops_file.secrets.data["POP_TXT_KEY"]
   zone_id = var.cloudflare_zone_id
 }
+
+resource "cloudflare_dns_record" "resend_mail" {
+  name    = "mail.karnwong.me"
+  proxied = false
+  ttl     = 1
+  type    = "CNAME"
+  content = "send.forge.rmta.net"
+  zone_id = var.cloudflare_zone_id
+}
