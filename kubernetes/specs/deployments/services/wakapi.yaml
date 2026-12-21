@@ -18,14 +18,6 @@ containers:
         value: https://wakapi.karnwong.me
       - name: WAKAPI_ALLOW_SIGNUP
         value: "false"
-      - name: WAKAPI_DB_TYPE
-        value: postgres
-      - name: WAKAPI_DB_HOST
-        value: wakapi-postgres-rw.services.svc.cluster.local
-      - name: WAKAPI_DB_PORT
-        value: "5432"
-      - name: WAKAPI_MAIL_SMTP_TLS
-        value: "true"
     envFrom:
       - secretRef:
           name: wakapi
