@@ -15,7 +15,7 @@ locals {
       "backup-readeck-db",
       "backup-transmission",
       "backup-wakapi",
-      "ddns",
+      # "ddns",
       "livegrep-clone",
       "livegrep-indexer-custom",
       "livegrep-restart",
