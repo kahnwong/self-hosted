@@ -1,12 +1,16 @@
 name: immich-postgres
 cnpg:
-  image: ghcr.io/tensorchord/cloudnative-vectorchord:18.6
+  image: ghcr.io/cloudnative-pg/postgresql:19.0-standard-trixie
   instances: 1
   database: immich
   owner: immich
   secret: immich-postgres
-  postgresql: # for existing database
+  postgresql:
     shared_preload_libraries:
-      - "vchord.so"
+      - "vchord"
+    extensions:
+      - name: vchord
+        image:
+          reference: ghcr.io/pgsty/cnpg/vchord:1.5.0-19
   init:
     - CREATE EXTENSION IF NOT EXISTS vchord CASCADE;

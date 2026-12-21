@@ -5,10 +5,10 @@ kubeGreen: true
 containers:
   - name: immich-server
     repository: ghcr.io/immich-app/immich-server
-    tag: v3.4.3
+    tag: v4.0.0
     port: 2283
     env:
-      - name: IMMICH_LOG_LEVEL
+      - name: IMMICH_CONFIG_LOGGING_LEVEL
         value: error
     envFrom:
       - secretRef:
@@ -16,10 +16,15 @@ containers:
     volumeMounts:
       - name: immich-upload
         mountPath: /usr/src/app/upload
+      - name: immich-cache
+        mountPath: /cache
 volumes:
   - name: immich-upload
     hostPath:
       path: /opt/immich/upload
+  - name: immich-cache
+    hostPath:
+      path: /opt/immich/cache
 service:
   port: 2283
   nodePort: 30030
