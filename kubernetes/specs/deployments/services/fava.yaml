@@ -5,7 +5,7 @@ kubeGreen: true
 containers:
   - name: fava
     repository: ghcr.io/kahnwong/docker-fava
-    tag: "577eed3"
+    tag: "099b902"
     port: 5000
     env:
       - name: FAVA_READ_ONLY
