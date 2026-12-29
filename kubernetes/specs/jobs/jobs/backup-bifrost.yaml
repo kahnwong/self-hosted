@@ -3,7 +3,7 @@ schedule: "1 0 * * *"
 containers:
   - name: backup-bifrost
     repository: ghcr.io/kahnwong/docker-aws-backup
-    tag: 33ad35b
+    tag: c4fbfca
     env:
       - name: MODE
         value: ARCHIVE

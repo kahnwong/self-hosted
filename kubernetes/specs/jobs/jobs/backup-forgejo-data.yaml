@@ -3,7 +3,7 @@ schedule: "0 22 1 * *"
 containers:
   - name: backup-forgejo-data
     repository: ghcr.io/kahnwong/docker-aws-backup
-    tag: 33ad35b
+    tag: c4fbfca
     env:
       - name: MODE
         value: ARCHIVE
