@@ -61,9 +61,6 @@ sync.koreader.karnwong.me {
 thai-tech-cal.karnwong.me {
     import knative thai-tech-cal.services
 }
-trmnl.karnwong.me {
-    import base 30086
-}
 wakapi.karnwong.me {
     import base 30041
 }

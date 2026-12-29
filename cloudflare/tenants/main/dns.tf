@@ -34,7 +34,6 @@ locals {
     "sshx",
     "thai-tech-cal",
     "todotxt",
-    "trmnl",
     "umami",
     "vaultwarden",
     "vzdko",

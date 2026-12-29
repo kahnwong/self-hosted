@@ -9,7 +9,6 @@ locals {
       "forgejo",
       "llm-honeypot",
       "ntfy",
-      "trmnl"
     ]
     jobs = [
       # backup

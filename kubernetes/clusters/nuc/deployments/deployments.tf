@@ -12,7 +12,6 @@ locals {
       "garage",
       "llm-honeypot",
       "ntfy",
-      "trmnl",
     ]
     services = [
       "cloud",

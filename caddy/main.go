@@ -31,7 +31,6 @@ func main() {
 			"sshx":          "30028",
 			"sync.koreader": "30066",
 			"thai-tech-cal": "thai-tech-cal.services",
-			"trmnl":         "30086",
 			"wakapi":        "30041",
 		},
 		"servicesAnubis": {
