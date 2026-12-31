@@ -1,7 +1,7 @@
 services:
   beszel:
     container_name: beszel
-    image: henrygd/beszel:0.21.2
+    image: henrygd/beszel:0.22.0
     # ports:
     #   - "8090:8090"
     environment:
