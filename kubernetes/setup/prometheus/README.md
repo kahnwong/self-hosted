@@ -1,6 +1,4 @@
-# Observability
-
-## Prometheus
+# Prometheus
 
 ```bash
 kubectl create namespace prometheus-system
