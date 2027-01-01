@@ -14,7 +14,7 @@ sudo ln -s /data/kubernetes/$service $service
 | ---- | ------- |
 | terraform | >= 1.3.6 |
 | helm | 3.3.0 |
-| kubectl | 3.0.2 |
+| kubectl | 3.0.4 |
 | kubernetes | 3.6.0 |
 
 ## Providers

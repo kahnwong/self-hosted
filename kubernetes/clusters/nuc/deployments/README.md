@@ -19,7 +19,7 @@ kubectl taint nodes argon storage-required=true:NoSchedule
 | ---- | ------- |
 | terraform | >= 1.3.6 |
 | helm | 3.3.0 |
-| kubectl | 3.0.2 |
+| kubectl | 3.0.4 |
 | kubernetes | 3.6.0 |
 | sops | 1.4.1 |
 
