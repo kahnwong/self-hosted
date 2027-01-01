@@ -204,7 +204,7 @@ resource "cloudflare_dns_record" "bird_private_dns" {
 
 resource "cloudflare_dns_record" "selfhosted_internal_dns" {
   for_each = local.selfhosted_internal
-  name     = each.key
+  name     = "${each.key}.karnwong.me"
   proxied  = false
   ttl      = 1
   type     = "A"
