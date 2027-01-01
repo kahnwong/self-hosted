@@ -19,6 +19,7 @@ locals {
   )
   application_proxy_admin_only = toset([
     "cloud",
+    "crowdsec",
     "fava",
     "livegrep",
     "notes",

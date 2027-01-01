@@ -38,6 +38,7 @@ func main() {
 			"go":  "30098",
 		},
 		"servicesForwardAuth": {
+			"crowdsec":  "30103",
 			"dashboard": "30053",
 			"fava":      "30065",
 			"ha":        "8123",

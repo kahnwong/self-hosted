@@ -64,6 +64,9 @@ thai-tech-cal.karnwong.me {
 wakapi.karnwong.me {
     import base 30041
 }
+crowdsec.karnwong.me {
+    import authentik_base 30103
+}
 dashboard.karnwong.me {
     import authentik_base 30053
 }

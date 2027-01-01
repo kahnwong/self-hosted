@@ -10,6 +10,7 @@ locals {
     "*",
     "bifrost",
     "cloud",
+    "crowdsec",
     "dashboard",
     "fava",
     "freellmapi",
