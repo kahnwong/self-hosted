@@ -4,7 +4,10 @@
 
 ## Setup
 
-`./setup.sh`
+```bash
+./setup.sh
+kubectl apply -f network-policy.yaml
+```
 
 ## Usage
 
