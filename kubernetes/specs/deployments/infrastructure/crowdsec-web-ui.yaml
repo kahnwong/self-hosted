@@ -3,7 +3,7 @@
 # CROWDSEC_PASSWORD=$(openssl rand -hex 32)
 # echo "$CROWDSEC_PASSWORD"
 # sudo cscli machines add crowdsec-web-ui --password "$CROWDSEC_PASSWORD" -f /dev/null
-# # then edit `sudo cat /etc/crowdsec/config.yaml` to use `0.0.0.0` for host
+# # then edit `sudo vi /etc/crowdsec/config.yaml` to use `0.0.0.0` for host
 # --------------------------
 kind: Deployment
 name: crowdsec-web-ui
