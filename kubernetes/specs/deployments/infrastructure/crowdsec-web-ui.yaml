@@ -13,6 +13,7 @@ containers:
     repository: ghcr.io/theduffman85/crowdsec-web-ui
     tag: 2026.12.17
     port: 3000
+    livenessProbePath: /api/health
     envFrom:
       - secretRef:
           name: crowdsec-web-ui
@@ -20,6 +21,8 @@ containers:
       runAsUser: 1000
       runAsGroup: 1000
       runAsNonRoot: true
+      appArmorProfile:
+        type: Unconfined
     volumeMounts:
       # sudo chown -R 1000:1000 data
       - name: data
