@@ -1,0 +1,33 @@
+# ----- setup -----
+# # on machine where crowdsec is located
+# CROWDSEC_PASSWORD=$(openssl rand -hex 32)
+# echo "$CROWDSEC_PASSWORD"
+# sudo cscli machines add crowdsec-web-ui --password "$CROWDSEC_PASSWORD" -f /dev/null
+# # then edit `sudo cat /etc/crowdsec/config.yaml` to use `0.0.0.0` for host
+# --------------------------
+kind: Deployment
+name: crowdsec-web-ui
+replicaCount: 1
+containers:
+  - name: crowdsec-web-ui
+    repository: ghcr.io/theduffman85/crowdsec-web-ui
+    tag: 2026.12.17
+    port: 3000
+    envFrom:
+      - secretRef:
+          name: crowdsec-web-ui
+    securityContext:
+      runAsUser: 1000
+      runAsGroup: 1000
+      runAsNonRoot: true
+    volumeMounts:
+      # sudo chown -R 1000:1000 data
+      - name: data
+        mountPath: /app/data
+volumes:
+  - name: data
+    hostPath:
+      path: /opt/crowdsec-web-ui/data
+service:
+  port: 3000
+  nodePort: 30103

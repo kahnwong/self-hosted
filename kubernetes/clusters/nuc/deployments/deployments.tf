@@ -7,6 +7,7 @@ locals {
     infrastructure = [
       "authentik-valkey",
       "bifrost",
+      "crowdsec-web-ui",
       "forgejo",
       "forgejo-anubis",
       "garage",
