@@ -3,7 +3,7 @@ schedule: "1 0 * * *"
 containers:
   - name: backup-golinks
     repository: ghcr.io/kahnwong/docker-aws-backup
-    tag: c4fbfca
+    tag: ce8bbc2
     env:
       - name: MODE
         value: ARCHIVE

@@ -3,7 +3,7 @@ schedule: "5 0 * * *"
 containers:
   - name: maintenance-backup-monthly-prune
     repository: ghcr.io/kahnwong/docker-aws-backup
-    tag: c4fbfca
+    tag: ce8bbc2
     command: ["sh", "-c"]
     args:
       - |
