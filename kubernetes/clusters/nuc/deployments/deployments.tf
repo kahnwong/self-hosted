@@ -162,6 +162,14 @@ resource "helm_release" "sandbox" {
   ]
 }
 
+
+
+
 resource "kubernetes_manifest" "sandbox_network_policy" {
   manifest = yamldecode(file("../../../specs/deployments/agent-sandboxes/network-policy.yaml"))
+}
+
+# ------ kubevirt ------ #
+resource "kubernetes_manifest" "kubevirt_network_policy" {
+  manifest = yamldecode(file("../../../specs/deployments/vms/network-policy.yaml"))
 }
