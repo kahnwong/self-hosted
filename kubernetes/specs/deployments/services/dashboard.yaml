@@ -5,7 +5,7 @@ kubeGreen: true
 containers:
   - name: dashboard
     repository: ghcr.io/kahnwong/dashboard
-    tag: "b7e0cfe"
+    tag: "89df440"
     port: 80
 service:
   port: 80

@@ -4,7 +4,7 @@ replicaCount: 1
 containers:
   - name: golinks
     repository: ghcr.io/kahnwong/golinks
-    tag: "c4b80f9"
+    tag: "aa82c55"
     port: 3000
     env:
       - name: MODE

@@ -2,7 +2,7 @@ name: thai-tech-cal
 containers:
   - name: thai-tech-cal
     repository: ghcr.io/kahnwong/ical-to-rss
-    tag: "01a9a70"
+    tag: "52242bb"
     port: 3000
     env:
       - name: ICAL_URL

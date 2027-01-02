@@ -3,7 +3,7 @@ schedule: 0 7 * * 5 # every Friday at 7am
 containers:
   - name: livegrep-clone
     repository: ghcr.io/kahnwong/livegrep-clone
-    tag: "4998b80"
+    tag: "0c8cc67"
     command:
       - sh
       - -c
