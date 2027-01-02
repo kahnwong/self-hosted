@@ -11,7 +11,7 @@ replicaCount: 1
 containers:
   - name: crowdsec-web-ui
     repository: ghcr.io/theduffman85/crowdsec-web-ui
-    tag: 2026.12.17
+    tag: 2027.1.1
     port: 3000
     livenessProbePath: /api/health
     envFrom:
